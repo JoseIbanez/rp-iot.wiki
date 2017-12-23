@@ -2,10 +2,9 @@ Welcome to the rp-iot wiki!
 
 # Project scope
 ## Telecom/IT
-* Raspberry
-* Arduino
+* Raspberry & Arduino
 * Bluetooth vs BLE
-* Python
+* RP to Arduino protocol
 * AWS
 ## Home control
 * Electricity
