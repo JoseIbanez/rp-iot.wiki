@@ -7,8 +7,10 @@
 ## Commands & Answers
 * Ping & Pong
 
-    cmd: PING
-    ans: PONG
+
+     cmd: PING
+     ans: PONG
+
 
 * Set relay status
 
