@@ -6,18 +6,17 @@
 * Safe
 ## Commands & Answers
 * Ping & Pong
-
-
-     cmd: PING
-     ans: PONG
-
-
+````     
+cmd: PING
+ans: PONG
+````
 * Set relay status
-
-    cmd: TTT;RRRR
-    aws: TTT;RRRR
-
+````
+cmd: TTT;RRRR
+aws: TTT;RRRR
+````
 * Get relay status
-
-    cmd: STATUS
-    ans: TTT;RRRR
+````
+cmd: STATUS
+ans: TTT;RRRR
+````
