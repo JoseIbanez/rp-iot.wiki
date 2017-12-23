@@ -4,7 +4,7 @@ Welcome to the rp-iot wiki!
 ## Telecom/IT
 * Raspberry & Arduino
 * Bluetooth vs BLE
-* [RT to Arduino protocol](../RP-to-arduino-protocol-(BT))
+* [RT to Arduino protocol](./RP-to-arduino-protocol-(BT))
 * AWS
 ## Home control
 * Electricity
