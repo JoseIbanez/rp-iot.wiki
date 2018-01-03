@@ -13,10 +13,13 @@ For instance, the cmd `010;1100` is asking for activation for 1st and 2nd relay 
 * Set relay status
 ````
 cmd: TTT;RRRR
-aws: TTT;RRRR
+ans: TTT;RRRR
 ````
 * Get relay status
 ````
 cmd: STATUS
+ans: TTT;RRRR
+
+cmd: S
 ans: TTT;RRRR
 ````
